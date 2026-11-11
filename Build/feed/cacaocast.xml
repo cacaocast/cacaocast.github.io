@@ -6905,5 +6905,27 @@
             <itunes:explicit>false</itunes:explicit>
             <itunes:duration>01:15:52</itunes:duration>
         </item>
+        <item>
+            <title>Épisode 306 - Apple, Clipster-app, SimBuddy 2, Daft Slop, Apple Music</title>
+            <link>https://cacaocast.com/episodes/306</link>
+            <description><![CDATA[<p>Bienvenue dans le trois-cent-sixi&egrave;me&nbsp;<a href="https://archive.org/download/cacaocast/cacaocast_306.mp3" title="CacaoCast Episode 306">épisode</a> de <a href="https://mastodon.world/@cacaocast" title="CacaoCast sur Mastodon.world">CacaoCast</a>! Dans cet épisode, <a href="https://mastodon.social/@philippec" title="Philippe Casgrain sur Mastodon.social">Philippe Casgrain</a> et <a href="https://mastodon.social/@philippeguitard" title="Philippe Guitard sur Mastodon.social">Philippe Guitard</a> discutent des sujets suivants:</p>
+                <ul>
+                    <li><a href="https://www.apple.com/ca/fr/newsroom/2026/10/apple-unveils-groundbreaking-macbook-pro-with-proled-xdr-display/" title="Apple">Apple</a> - Les nouveautés </li>
+                    <li><a href="https://clipster-app.com/fr" title="Clipster-app">Clipster-app</a> - Un presse-papier multi-plateforme</li>
+                    <li><a href="https://furbo.org/2026/11/05/simbuddy-2-a-better-bff/" title="SimBuddy 2">SimBuddy 2</a> - Mis-à-jour pour le DeviceHub</li>
+                    <li><a href="https://mastodon.social/@obrhoff/117466724462752253" title="Daft Slop">Daft Slop</a> - Détecteur de musique IA</li>
+                    <li><a href="https://music.apple.com/cacaocast" title="Apple Music">Apple Music</a> - Vous y trouverez Cacaocast</li>
+               </ul>
+                <p><a href="https://archive.org/download/cacaocast/cacaocast_306.mp3" title="CacaoCast Episode 306">Ecoutez cet &eacute;pisode</a></p>]]></description>
+            <pubDate>Wed, 11 Nov 2026 17:00:00 EST</pubDate>
+            <enclosure url="https://archive.org/download/cacaocast/cacaocast_306.mp3" length="81787858" type="audio/mpeg"/>
+            <guid isPermaLink="false">episode-306-apple-clipster-app-simbuddy-2-daft-slop-apple-music</guid>
+            <itunes:author>Philippe Guitard et Philippe Casgrain</itunes:author>
+            <itunes:subtitle>Apple, Clipster-app, SimBuddy 2, Daft Slop et Apple Music sont les sujets abordés par Philippe Casgrain et Philippe Guitard dans cet épisode</itunes:subtitle>
+            <itunes:summary>Apple, Clipster-app, SimBuddy 2, Daft Slop et Apple Music sont les sujets abordés par Philippe Casgrain et Philippe Guitard dans cet épisode</itunes:summary>
+            <itunes:keywords>Apple,macOS,iOS,ipadOS,watchOS,tvOS,visionOS,Cocoa,Swift,SwiftUI,Objective-C,Obj-C,Mac,iPhone,Apple Watch,Xcode,Développeur,français,french</itunes:keywords>
+            <itunes:explicit>false</itunes:explicit>
+            <itunes:duration>01:05:19</itunes:duration>
+        </item>
 	</channel>
 </rss>
