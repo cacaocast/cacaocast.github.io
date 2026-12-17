@@ -6927,5 +6927,28 @@
             <itunes:explicit>false</itunes:explicit>
             <itunes:duration>01:05:19</itunes:duration>
         </item>
+        <item>
+            <title>Épisode 307 - App Replacement, TinyCast, Cadova, PrintVault, Kerbal Space Program, SlopStrap</title>
+            <link>https://cacaocast.com/episodes/307</link>
+            <description><![CDATA[<p>Bienvenue dans le trois-cent-septi&egrave;me&nbsp;<a href="https://archive.org/download/cacaocast/cacaocast_307.mp3" title="CacaoCast Episode 307">épisode</a> de <a href="https://mastodon.world/@cacaocast" title="CacaoCast sur Mastodon.world">CacaoCast</a>! Dans cet épisode, <a href="https://mastodon.social/@philippec" title="Philippe Casgrain sur Mastodon.social">Philippe Casgrain</a> et <a href="https://mastodon.social/@philippeguitard" title="Philippe Guitard sur Mastodon.social">Philippe Guitard</a> discutent des sujets suivants:</p>
+                <ul>
+                    <li><a href="https://developer.apple.com/news/migrate-users-with-app-replacement" title="App Replacement">App Replacement</a> - Pour déménager vos usagers</li>
+                    <li><a href="https://tinycast.dev/" title="TinyCast">TinyCast</a> - Pour aller plus loin que Spotlight, en code source libre</li>
+                    <li><a href="https://github.com/tomasf/Cadova" title="Cadova">Cadova</a> - Décrivez vos structures 3D en “SwiftUI”</li>
+                    <li><a href="https://github.com/camstevenson/printvault" title="PrintVault">PrintVault</a> - Pour gérer vos fichiers 3D</li>
+                    <li><a href="https://www.kerbalspaceprogram.com/" title="Kerbal Space Program">Kerbal Space Program</a> - Philippe est vieux jeu</li>
+                    <li><a href="https://slopstrap.mikelacher.com/" title="SlopStrap">SlopStrap</a> - Pour faire tendance avec votre site web</li>
+               </ul>
+                <p><a href="https://archive.org/download/cacaocast/cacaocast_307.mp3" title="CacaoCast Episode 307">Ecoutez cet &eacute;pisode</a></p>]]></description>
+            <pubDate>Thu, 17 Nov 2026 17:00:00 EST</pubDate>
+            <enclosure url="https://archive.org/download/cacaocast/cacaocast_307.mp3" length="57921867" type="audio/mpeg"/>
+            <guid isPermaLink="false">episode-307-app-replacement-tinycast-cadova-printvault-kerbal-space-program-slopstrap</guid>
+            <itunes:author>Philippe Guitard et Philippe Casgrain</itunes:author>
+            <itunes:subtitle>App Replacement, TinyCast, Cadova, PrintVault, Kerbal Space Progra et SlopStrap sont les sujets abordés par Philippe Casgrain et Philippe Guitard dans cet épisode</itunes:subtitle>
+            <itunes:summary>App Replacement, TinyCast, Cadova, PrintVault, Kerbal Space Progra et SlopStrap sont les sujets abordés par Philippe Casgrain et Philippe Guitard dans cet épisode</itunes:summary>
+            <itunes:keywords>Apple,macOS,iOS,ipadOS,watchOS,tvOS,visionOS,Cocoa,Swift,SwiftUI,Objective-C,Obj-C,Mac,iPhone,Apple Watch,Xcode,Développeur,français,french</itunes:keywords>
+            <itunes:explicit>false</itunes:explicit>
+            <itunes:duration>00:45:26</itunes:duration>
+        </item>
 	</channel>
 </rss>
